@@ -23,7 +23,6 @@
         <section id="cartSection">
             <h2>Shopping Cart</h2>
             <div id="cart"></div>
-
             <h3 id="subtotal"></h3>
             <h3 id="tax"></h3>
             <h3 id="total"></h3>
@@ -31,19 +30,15 @@
 
     </main>
 
-    <hr>
-
     <section id="checkoutSection">
         <h2>Checkout</h2>
 
         <form id="checkoutForm">
-
             <input type="text" id="fullname" placeholder="Full Name">
             <input type="text" id="email" placeholder="Email Address">
             <input type="text" id="phone" placeholder="Phone Number (123-456-7890)">
             <input type="text" id="address" placeholder="Address">
             <input type="text" id="city" placeholder="City">
-
             <select id="province">
                 <option value="">Select Province</option>
                 <option>Ontario</option>
@@ -57,15 +52,12 @@
                 <option>PEI</option>
                 <option>Newfoundland</option>
             </select>
-
             <input type="text" id="postal" placeholder="Postal Code (A1A 1A1)">
-
+            <input type="text" id="promo" placeholder="Promo Code (e.g., SAVE)">
             <button type="button" id="checkoutBtn">Complete Purchase</button>
-
         </form>
 
         <div id="errors"></div>
-
     </section>
 
     <section id="receiptSection" style="display:none;">
