@@ -1,0 +1,153 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.pCard {
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+figure {
+    margin: 0;
+    padding: 0;
+}
+
+figure img {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.pInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input[type="button"] {
+    background-color: red;
+    color: white;
+    width: 180px;
+    border-radius: 5px;
+    padding: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+input[type="button"]:hover {
+    background-color: darkred;
+}
+
+#cartSection {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+#cart p {
+    margin: 5px 0;
+}
+
+#checkoutForm {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+#checkoutForm input, #checkoutForm select, #checkoutForm button {
+    width: 100%;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+#checkoutForm button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#checkoutForm button:hover {
+    background-color: #45a049;
+}
+
+#receiptSection {
+    max-width: 600px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+#receipt table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+#receipt th, #receipt td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+#receipt th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+#receipt td {
+    background-color: #fafafa;
+}
+
+#receipt tfoot td {
+    font-weight: bold;
+    background-color: #eaeaea;
+}
+
+#summarySection {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
